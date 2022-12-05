@@ -1,2 +1,2 @@
 # Tudengiabi #
-Siin on veebileht mis tutvustab Tartu tudengeid igasuguste baari ja klubidega üle linna.
+Siin on veebileht mis tutvustab Tartu tudengeid igasuguste baari ja klubidega üle linna. HTML failid on igal vahelehel eraldi. Kokku on kaks CSS faili ja üks JS fail. Üks CSS fail annab info põhilehele ja teine annab info teistele lehtedele.
